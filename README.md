@@ -1,5 +1,9 @@
 # Windsor’s labour market in provincial context
 
+[Download the Power BI project](powerbi/Labour.zip) · [Opening instructions and DAX](powerbi/README.md)
+
+![Rolling labour market data preview](powerbi/rolling.png)
+
 <!-- latest -->
 ## Latest estimates
 

@@ -26,3 +26,7 @@ Before submitting, include the full original prompt if requested and describe on
 ## GitHub automation
 
 Prompt: “can we similar things like what i've done for the truck crossing projects: set up github and automatic reshershing?” Codex adapted the date filters, validation, charts and README, separated the dated brief from live data and prepared GitHub Actions.
+
+## Power BI
+
+Prompt: “ok, let’s develop a Power BI labour market dashboard”. Codex adapted the truck report layout, generated Power Query inputs, DAX and two report pages, and added Python previews, binding checks and packaging to the refresh job. Desktop testing is pending.

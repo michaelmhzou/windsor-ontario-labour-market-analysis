@@ -1,0 +1,431 @@
+{
+  "name": "Labour",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": false
+    },
+    "tables": [
+      {
+        "name": "RollingPick",
+        "columns": [
+          {
+            "name": "Period",
+            "dataType": "dateTime",
+            "sourceColumn": "Period",
+            "summarizeBy": "none",
+            "isHidden": false,
+            "formatString": "MMM yyyy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "RollingPick",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [Period=datetime], {",
+                "{#datetime(2025,1,1,0,0,0)},\n{#datetime(2025,2,1,0,0,0)},\n{#datetime(2025,3,1,0,0,0)},\n{#datetime(2025,4,1,0,0,0)},\n{#datetime(2025,5,1,0,0,0)},\n{#datetime(2025,6,1,0,0,0)},\n{#datetime(2025,7,1,0,0,0)},\n{#datetime(2025,8,1,0,0,0)},\n{#datetime(2025,9,1,0,0,0)},\n{#datetime(2025,10,1,0,0,0)},\n{#datetime(2025,11,1,0,0,0)},\n{#datetime(2025,12,1,0,0,0)},\n{#datetime(2026,1,1,0,0,0)},\n{#datetime(2026,2,1,0,0,0)},\n{#datetime(2026,3,1,0,0,0)},\n{#datetime(2026,4,1,0,0,0)},\n{#datetime(2026,5,1,0,0,0)},\n{#datetime(2026,6,1,0,0,0)},\n{#datetime(2026,7,1,0,0,0)},\n{#datetime(2026,8,1,0,0,0)},\n{#datetime(2026,9,1,0,0,0)},\n{#datetime(2026,10,1,0,0,0)},\n{#datetime(2026,11,1,0,0,0)}",
+                "})"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rolling",
+        "columns": [
+          {
+            "name": "Period",
+            "dataType": "dateTime",
+            "sourceColumn": "Period",
+            "summarizeBy": "none",
+            "isHidden": false,
+            "formatString": "MMM yyyy"
+          },
+          {
+            "name": "Area",
+            "dataType": "string",
+            "sourceColumn": "Area",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Population",
+            "dataType": "int64",
+            "sourceColumn": "Population",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Workforce",
+            "dataType": "int64",
+            "sourceColumn": "Workforce",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Employed",
+            "dataType": "int64",
+            "sourceColumn": "Employed",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Jobless",
+            "dataType": "int64",
+            "sourceColumn": "Jobless",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "ER",
+            "dataType": "double",
+            "sourceColumn": "ER",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "PR",
+            "dataType": "double",
+            "sourceColumn": "PR",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "UR",
+            "dataType": "double",
+            "sourceColumn": "UR",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Rolling",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [Period=datetime, Area=text, Population=Int64.Type, Workforce=Int64.Type, Employed=Int64.Type, Jobless=Int64.Type, ER=number, PR=number, UR=number], {",
+                "{#datetime(2025,1,1,0,0,0),\"Windsor CMA\",408500,265600,240900,24700,0.59,0.65,0.09300000000000001},\n{#datetime(2025,1,1,0,0,0),\"Ontario\",13604600,8883500,8205700,677800,0.603,0.653,0.076},\n{#datetime(2025,2,1,0,0,0),\"Windsor CMA\",408900,266300,241200,25200,0.59,0.6509999999999999,0.095},\n{#datetime(2025,2,1,0,0,0),\"Ontario\",13625100,8895500,8230000,665500,0.604,0.653,0.075},\n{#datetime(2025,3,1,0,0,0),\"Windsor CMA\",409200,264900,239800,25100,0.586,0.647,0.095},\n{#datetime(2025,3,1,0,0,0),\"Ontario\",13644100,8900500,8233800,666700,0.603,0.652,0.075},\n{#datetime(2025,4,1,0,0,0),\"Windsor CMA\",409400,264900,236100,28800,0.5770000000000001,0.647,0.109},\n{#datetime(2025,4,1,0,0,0),\"Ontario\",13662100,8892500,8220300,672200,0.602,0.6509999999999999,0.076},\n{#datetime(2025,5,1,0,0,0),\"Windsor CMA\",409800,262600,234000,28600,0.5710000000000001,0.6409999999999999,0.109},\n{#datetime(2025,5,1,0,0,0),\"Ontario\",13678700,8892000,8204400,687500,0.6,0.65,0.077},\n{#datetime(2025,6,1,0,0,0),\"Windsor CMA\",409800,261000,231900,29000,0.5660000000000001,0.637,0.111},\n{#datetime(2025,6,1,0,0,0),\"Ontario\",13693100,8894500,8200000,694500,0.599,0.65,0.078},\n{#datetime(2025,7,1,0,0,0),\"Windsor CMA\",409500,256200,230300,25900,0.562,0.626,0.10099999999999999},\n{#datetime(2025,7,1,0,0,0),\"Ontario\",13704500,8904000,8207500,696500,0.599,0.65,0.078},\n{#datetime(2025,8,1,0,0,0),\"Windsor CMA\",409000,258800,230000,28800,0.562,0.633,0.111},\n{#datetime(2025,8,1,0,0,0),\"Ontario\",13714500,8896000,8204900,691100,0.598,0.649,0.078},\n{#datetime(2025,9,1,0,0,0),\"Windsor CMA\",408600,261300,234000,27300,0.573,0.64,0.10400000000000001},\n{#datetime(2025,9,1,0,0,0),\"Ontario\",13723600,8897300,8202200,695000,0.598,0.648,0.078},\n{#datetime(2025,10,1,0,0,0),\"Windsor CMA\",408300,267500,241500,26000,0.591,0.655,0.09699999999999999},\n{#datetime(2025,10,1,0,0,0),\"Ontario\",13732500,8902500,8214300,688200,0.598,0.648,0.077},\n{#datetime(2025,11,1,0,0,0),\"Windsor CMA\",408000,267400,246000,21400,0.603,0.655,0.08},\n{#datetime(2025,11,1,0,0,0),\"Ontario\",13741000,8915300,8236400,678900,0.599,0.649,0.076},\n{#datetime(2025,12,1,0,0,0),\"Windsor CMA\",407600,266900,246700,20200,0.605,0.655,0.076},\n{#datetime(2025,12,1,0,0,0),\"Ontario\",13747300,8943900,8261100,682700,0.601,0.6509999999999999,0.076},\n{#datetime(2026,1,1,0,0,0),\"Windsor CMA\",407300,263400,242100,21300,0.594,0.647,0.081},\n{#datetime(2026,1,1,0,0,0),\"Ontario\",13750400,8918600,8246300,672300,0.6,0.649,0.075},\n{#datetime(2026,2,1,0,0,0),\"Windsor CMA\",407400,259900,239300,20700,0.5870000000000001,0.638,0.08},\n{#datetime(2026,2,1,0,0,0),\"Ontario\",13752400,8908400,8231300,677100,0.599,0.648,0.076},\n{#datetime(2026,3,1,0,0,0),\"Windsor CMA\",407900,259000,236900,22100,0.581,0.635,0.085},\n{#datetime(2026,3,1,0,0,0),\"Ontario\",13754700,8872600,8208200,664400,0.597,0.645,0.075},\n{#datetime(2026,4,1,0,0,0),\"Windsor CMA\",408300,255300,234500,20800,0.574,0.625,0.081},\n{#datetime(2026,4,1,0,0,0),\"Ontario\",13757900,8895300,8221500,673800,0.598,0.647,0.076},\n{#datetime(2026,5,1,0,0,0),\"Windsor CMA\",408800,253100,232400,20700,0.568,0.619,0.08199999999999999},\n{#datetime(2026,5,1,0,0,0),\"Ontario\",13761900,8904200,8247700,656600,0.599,0.647,0.07400000000000001},\n{#datetime(2026,6,1,0,0,0),\"Windsor CMA\",409400,252100,232000,20100,0.5670000000000001,0.616,0.08},\n{#datetime(2026,6,1,0,0,0),\"Ontario\",13767800,8908200,8270200,638000,0.601,0.647,0.07200000000000001},\n{#datetime(2026,7,1,0,0,0),\"Windsor CMA\",410000,257700,238000,19700,0.58,0.629,0.076},\n{#datetime(2026,7,1,0,0,0),\"Ontario\",13775400,8911500,8295700,615700,0.602,0.647,0.069},\n{#datetime(2026,8,1,0,0,0),\"Windsor CMA\",410500,263900,244100,19800,0.595,0.643,0.075},\n{#datetime(2026,8,1,0,0,0),\"Ontario\",13783900,8913800,8301400,612400,0.602,0.647,0.069},\n{#datetime(2026,9,1,0,0,0),\"Windsor CMA\",411100,264400,245300,19200,0.597,0.643,0.073},\n{#datetime(2026,9,1,0,0,0),\"Ontario\",13791300,8919500,8305900,613600,0.602,0.647,0.069},\n{#datetime(2026,10,1,0,0,0),\"Windsor CMA\",411600,264400,244500,19800,0.594,0.642,0.075},\n{#datetime(2026,10,1,0,0,0),\"Ontario\",13801100,8918100,8290300,627800,0.601,0.6459999999999999,0.07},\n{#datetime(2026,11,1,0,0,0),\"Windsor CMA\",412100,263200,239900,23300,0.5820000000000001,0.639,0.08900000000000001},\n{#datetime(2026,11,1,0,0,0),\"Ontario\",13812700,8915300,8276500,638800,0.599,0.645,0.07200000000000001}",
+                "})"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "R Label",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN FORMAT(EDATE(chosenPeriod,-2),\"MMM yyyy\") & \"  –  \" & FORMAT(chosenPeriod,\"MMM yyyy\")"
+          },
+          {
+            "name": "R Local",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[UR]), Rolling[Period] = chosenPeriod, Rolling[Area] = \"Windsor CMA\")",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Local trend",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN VAR d = SELECTEDVALUE(Rolling[Period]) RETURN IF(d <= chosenPeriod && d > EDATE(chosenPeriod,-12), CALCULATE(MAX(Rolling[UR]), Rolling[Area] = \"Windsor CMA\"))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Province",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[UR]), Rolling[Period] = chosenPeriod, Rolling[Area] = \"Ontario\")",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Province trend",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN VAR d = SELECTEDVALUE(Rolling[Period]) RETURN IF(d <= chosenPeriod && d > EDATE(chosenPeriod,-12), CALCULATE(MAX(Rolling[UR]), Rolling[Area] = \"Ontario\"))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Difference",
+            "expression": "ROUND(100*([R Local]-[R Province]),1)",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\""
+          },
+          {
+            "name": "R Employment",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[ER]), Rolling[Period] = chosenPeriod, Rolling[Area] = \"Windsor CMA\")",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Employment trend",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN VAR d = SELECTEDVALUE(Rolling[Period]) RETURN IF(d <= chosenPeriod && d > EDATE(chosenPeriod,-12), CALCULATE(MAX(Rolling[ER]), Rolling[Area] = \"Windsor CMA\"))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Participation",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[PR]), Rolling[Period] = chosenPeriod, Rolling[Area] = \"Windsor CMA\")",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Participation trend",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN VAR d = SELECTEDVALUE(Rolling[Period]) RETURN IF(d <= chosenPeriod && d > EDATE(chosenPeriod,-12), CALCULATE(MAX(Rolling[PR]), Rolling[Area] = \"Windsor CMA\"))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Table Population",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[Population]), Rolling[Period] = chosenPeriod)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R Table Workforce",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[Workforce]), Rolling[Period] = chosenPeriod)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R Table Employed",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[Employed]), Rolling[Period] = chosenPeriod)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R Table Jobless",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[Jobless]), Rolling[Period] = chosenPeriod)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "R Table UR",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[UR]), Rolling[Period] = chosenPeriod)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Table ER",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[ER]), Rolling[Period] = chosenPeriod)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Table PR",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN CALCULATE(MAX(Rolling[PR]), Rolling[Period] = chosenPeriod)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "R Change",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN VAR priorRate=CALCULATE(MAX(Rolling[UR]), Rolling[Period] = EDATE(chosenPeriod,-12)) RETURN IF(NOT ISBLANK(priorRate),ROUND(100*(CALCULATE(MAX(Rolling[UR]), Rolling[Period] = chosenPeriod)-priorRate),1))",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\""
+          },
+          {
+            "name": "R Insight",
+            "expression": "VAR chosenPeriod = MAX(RollingPick[Period]) RETURN VAR d=chosenPeriod VAR past=EDATE(d,-12) VAR f=CALCULATE(MAX(Rolling[Workforce]), Rolling[Period] = past, Rolling[Area] = \"Windsor CMA\") VAR e=CALCULATE(MAX(Rolling[Employed]), Rolling[Period] = past, Rolling[Area] = \"Windsor CMA\") RETURN IF(ISBLANK(f),\"Windsor CMA    /    First period in this series. Select a later period for year-over-year changes.\", \"Windsor CMA    /    Year over year      •      Labour force   \" & FORMAT(CALCULATE(MAX(Rolling[Workforce]), Rolling[Period] = chosenPeriod, Rolling[Area] = \"Windsor CMA\") - f,\"+#,0;-#,0;0\") & \"       •       Employment   \" & FORMAT(CALCULATE(MAX(Rolling[Employed]), Rolling[Period] = chosenPeriod, Rolling[Area] = \"Windsor CMA\") - e,\"+#,0;-#,0;0\") & \"       •       Unemployed   \" & FORMAT(CALCULATE(MAX(Rolling[Jobless]), Rolling[Period] = chosenPeriod, Rolling[Area] = \"Windsor CMA\") - CALCULATE(MAX(Rolling[Jobless]), Rolling[Period] = past, Rolling[Area] = \"Windsor CMA\"),\"+#,0;-#,0;0\"))"
+          }
+        ]
+      },
+      {
+        "name": "AnnualPick",
+        "columns": [
+          {
+            "name": "Period",
+            "dataType": "dateTime",
+            "sourceColumn": "Period",
+            "summarizeBy": "none",
+            "isHidden": false,
+            "formatString": "yyyy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "AnnualPick",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [Period=datetime], {",
+                "{#datetime(2019,1,1,0,0,0)},\n{#datetime(2020,1,1,0,0,0)},\n{#datetime(2021,1,1,0,0,0)},\n{#datetime(2022,1,1,0,0,0)},\n{#datetime(2023,1,1,0,0,0)},\n{#datetime(2024,1,1,0,0,0)},\n{#datetime(2025,1,1,0,0,0)}",
+                "})"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Annual",
+        "columns": [
+          {
+            "name": "Period",
+            "dataType": "dateTime",
+            "sourceColumn": "Period",
+            "summarizeBy": "none",
+            "isHidden": false,
+            "formatString": "yyyy"
+          },
+          {
+            "name": "Area",
+            "dataType": "string",
+            "sourceColumn": "Area",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Population",
+            "dataType": "int64",
+            "sourceColumn": "Population",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Workforce",
+            "dataType": "int64",
+            "sourceColumn": "Workforce",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Employed",
+            "dataType": "int64",
+            "sourceColumn": "Employed",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Jobless",
+            "dataType": "int64",
+            "sourceColumn": "Jobless",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "ER",
+            "dataType": "double",
+            "sourceColumn": "ER",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "PR",
+            "dataType": "double",
+            "sourceColumn": "PR",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "UR",
+            "dataType": "double",
+            "sourceColumn": "UR",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Annual",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table(type table [Period=datetime, Area=text, Population=Int64.Type, Workforce=Int64.Type, Employed=Int64.Type, Jobless=Int64.Type, ER=number, PR=number, UR=number], {",
+                "{#datetime(2019,1,1,0,0,0),\"Windsor CMA\",359400,221400,207600,13800,0.578,0.616,0.062},\n{#datetime(2019,1,1,0,0,0),\"Ontario\",12038800,7848000,7412900,435100,0.616,0.652,0.055},\n{#datetime(2020,1,1,0,0,0),\"Windsor CMA\",364700,206100,181300,24800,0.49700000000000005,0.565,0.12},\n{#datetime(2020,1,1,0,0,0),\"Ontario\",12246600,7805600,7043400,762100,0.575,0.637,0.098},\n{#datetime(2021,1,1,0,0,0),\"Windsor CMA\",367200,222800,202100,20600,0.55,0.607,0.092},\n{#datetime(2021,1,1,0,0,0),\"Ontario\",12361200,8060100,7404800,655300,0.599,0.652,0.081},\n{#datetime(2022,1,1,0,0,0),\"Windsor CMA\",375300,226400,210000,16500,0.56,0.603,0.073},\n{#datetime(2022,1,1,0,0,0),\"Ontario\",12568400,8221500,7764100,457400,0.618,0.654,0.055999999999999994},\n{#datetime(2023,1,1,0,0,0),\"Windsor CMA\",386600,247800,232300,15400,0.601,0.6409999999999999,0.062},\n{#datetime(2023,1,1,0,0,0),\"Ontario\",12922900,8483800,8006100,477700,0.62,0.6559999999999999,0.055999999999999994},\n{#datetime(2024,1,1,0,0,0),\"Windsor CMA\",402900,258600,237200,21400,0.589,0.642,0.083},\n{#datetime(2024,1,1,0,0,0),\"Ontario\",13416300,8754700,8146100,608600,0.607,0.653,0.07},\n{#datetime(2025,1,1,0,0,0),\"Windsor CMA\",408800,263700,238100,25500,0.5820000000000001,0.645,0.09699999999999999},\n{#datetime(2025,1,1,0,0,0),\"Ontario\",13702000,8911000,8227000,684000,0.6,0.65,0.077}",
+                "})"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "A Label",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN FORMAT(chosenPeriod,\"yyyy\") & \"    /    Annual average\""
+          },
+          {
+            "name": "A Local",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[UR]), Annual[Period] = chosenPeriod, Annual[Area] = \"Windsor CMA\")",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "A Local trend",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN VAR d = SELECTEDVALUE(Annual[Period]) RETURN IF(d <= chosenPeriod && d > EDATE(chosenPeriod,-1200), CALCULATE(MAX(Annual[UR]), Annual[Area] = \"Windsor CMA\"))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "A Province",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[UR]), Annual[Period] = chosenPeriod, Annual[Area] = \"Ontario\")",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "A Province trend",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN VAR d = SELECTEDVALUE(Annual[Period]) RETURN IF(d <= chosenPeriod && d > EDATE(chosenPeriod,-1200), CALCULATE(MAX(Annual[UR]), Annual[Area] = \"Ontario\"))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "A Difference",
+            "expression": "ROUND(100*([A Local]-[A Province]),1)",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\""
+          },
+          {
+            "name": "A Employment",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[ER]), Annual[Period] = chosenPeriod, Annual[Area] = \"Windsor CMA\")",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "A Participation",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[PR]), Annual[Period] = chosenPeriod, Annual[Area] = \"Windsor CMA\")",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "A Employment trend",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN VAR d = SELECTEDVALUE(Annual[Period]) VAR baseN = CALCULATE(MAX(Annual[Employed]), Annual[Period] = DATE(2019,1,1), Annual[Area] = \"Windsor CMA\") RETURN IF(d <= chosenPeriod, 100 * DIVIDE(CALCULATE(MAX(Annual[Employed]), Annual[Area] = \"Windsor CMA\"),baseN))",
+            "formatString": "0.0"
+          },
+          {
+            "name": "A Population trend",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN VAR d = SELECTEDVALUE(Annual[Period]) VAR baseN = CALCULATE(MAX(Annual[Population]), Annual[Period] = DATE(2019,1,1), Annual[Area] = \"Windsor CMA\") RETURN IF(d <= chosenPeriod, 100 * DIVIDE(CALCULATE(MAX(Annual[Population]), Annual[Area] = \"Windsor CMA\"),baseN))",
+            "formatString": "0.0"
+          },
+          {
+            "name": "A Table Population",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[Population]), Annual[Period] = chosenPeriod)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "A Table Workforce",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[Workforce]), Annual[Period] = chosenPeriod)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "A Table Employed",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[Employed]), Annual[Period] = chosenPeriod)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "A Table Jobless",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[Jobless]), Annual[Period] = chosenPeriod)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "A Table UR",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[UR]), Annual[Period] = chosenPeriod)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "A Table ER",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[ER]), Annual[Period] = chosenPeriod)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "A Table PR",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN CALCULATE(MAX(Annual[PR]), Annual[Period] = chosenPeriod)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "A Change",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN VAR priorRate=CALCULATE(MAX(Annual[UR]), Annual[Period] = EDATE(chosenPeriod,-12)) RETURN IF(NOT ISBLANK(priorRate),ROUND(100*(CALCULATE(MAX(Annual[UR]), Annual[Period] = chosenPeriod)-priorRate),1))",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\""
+          },
+          {
+            "name": "A Insight",
+            "expression": "VAR chosenPeriod = MAX(AnnualPick[Period]) RETURN VAR d=chosenPeriod VAR past=EDATE(d,-12) VAR f=CALCULATE(MAX(Annual[Workforce]), Annual[Period] = past, Annual[Area] = \"Windsor CMA\") VAR e=CALCULATE(MAX(Annual[Employed]), Annual[Period] = past, Annual[Area] = \"Windsor CMA\") RETURN IF(ISBLANK(f),\"Windsor CMA    /    First period in this series. Select a later period for year-over-year changes.\", \"Windsor CMA    /    Year over year      •      Labour force   \" & FORMAT(CALCULATE(MAX(Annual[Workforce]), Annual[Period] = chosenPeriod, Annual[Area] = \"Windsor CMA\") - f,\"+#,0;-#,0;0\") & \"       •       Employment   \" & FORMAT(CALCULATE(MAX(Annual[Employed]), Annual[Period] = chosenPeriod, Annual[Area] = \"Windsor CMA\") - e,\"+#,0;-#,0;0\") & \"       •       Unemployed   \" & FORMAT(CALCULATE(MAX(Annual[Jobless]), Annual[Period] = chosenPeriod, Annual[Area] = \"Windsor CMA\") - CALCULATE(MAX(Annual[Jobless]), Annual[Period] = past, Annual[Area] = \"Windsor CMA\"),\"+#,0;-#,0;0\"))"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
