@@ -1,7 +1,10 @@
+PASS  Valid ZIP. If blocked, use browser instructions in README.
 PASS  14100461 CSV present
 https://www150.statcan.gc.ca/n1/tbl/csv/14100461-eng.zip | SHA256 67db20afca80c67600bf3234c40a4b37b1f77647c9bb8a47b58791207b411932
+PASS  Valid ZIP. If blocked, use browser instructions in README.
 PASS  14100327 CSV present
 https://www150.statcan.gc.ca/n1/tbl/csv/14100327-eng.zip | SHA256 6c13ce1dd34c507ad84c37dbea52dabb38c72f2db893260e0966e4b789b4445f
+PASS  Valid ZIP. If blocked, use browser instructions in README.
 PASS  14100459 CSV present
 https://www150.statcan.gc.ca/n1/tbl/csv/14100459-eng.zip | SHA256 f297d7c18f237364c3ab1eefe9c88b0698a37d35d670558f8a51517a87950dd9
 PASS  Unique period, region and indicator
