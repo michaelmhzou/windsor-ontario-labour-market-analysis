@@ -1,0 +1,421 @@
+period,region,DGUID,source,VECTOR,metric,UOM,SCALAR_FACTOR,STATUS,SYMBOL,TERMINATED,estimate
+2019,Ontario,2021A000235,14100327,v1063546094,Population,Persons in thousands,units,,,,12038.8
+2019,Ontario,2021A000235,14100327,v1063546160,Labour force,Persons in thousands,units,,,,7848.0
+2019,Ontario,2021A000235,14100327,v1063546226,Employment,Persons in thousands,units,,,,7412.9
+2019,Ontario,2021A000235,14100327,v1063546424,Unemployment,Persons in thousands,units,,,,435.1
+2019,Ontario,2021A000235,14100327,v1063546556,Unemployment rate,Percent,units,,,,5.5
+2019,Ontario,2021A000235,14100327,v1063546622,Participation rate,Percent,units,,,,65.2
+2019,Ontario,2021A000235,14100327,v1063546688,Employment rate,Percent,units,,,,61.6
+2019,"Windsor, Ontario",2021S0503559,14100461,v1642726858,Population,Persons in thousands,units,,,,359.4
+2019,"Windsor, Ontario",2021S0503559,14100461,v1642726885,Labour force,Persons in thousands,units,,,,221.4
+2019,"Windsor, Ontario",2021S0503559,14100461,v1642726912,Employment,Persons in thousands,units,,,,207.6
+2019,"Windsor, Ontario",2021S0503559,14100461,v1642726993,Unemployment,Persons in thousands,units,,,,13.8
+2019,"Windsor, Ontario",2021S0503559,14100461,v1642727047,Unemployment rate,Percent,units,,,,6.2
+2019,"Windsor, Ontario",2021S0503559,14100461,v1642727074,Participation rate,Percent,units,,,,61.6
+2019,"Windsor, Ontario",2021S0503559,14100461,v1642727101,Employment rate,Percent,units,,,,57.8
+2020,Ontario,2021A000235,14100327,v1063546094,Population,Persons in thousands,units,,,,12246.6
+2020,Ontario,2021A000235,14100327,v1063546160,Labour force,Persons in thousands,units,,,,7805.6
+2020,Ontario,2021A000235,14100327,v1063546226,Employment,Persons in thousands,units,,,,7043.4
+2020,Ontario,2021A000235,14100327,v1063546424,Unemployment,Persons in thousands,units,,,,762.1
+2020,Ontario,2021A000235,14100327,v1063546556,Unemployment rate,Percent,units,,,,9.8
+2020,Ontario,2021A000235,14100327,v1063546622,Participation rate,Percent,units,,,,63.7
+2020,Ontario,2021A000235,14100327,v1063546688,Employment rate,Percent,units,,,,57.5
+2020,"Windsor, Ontario",2021S0503559,14100461,v1642726858,Population,Persons in thousands,units,,,,364.7
+2020,"Windsor, Ontario",2021S0503559,14100461,v1642726885,Labour force,Persons in thousands,units,,,,206.1
+2020,"Windsor, Ontario",2021S0503559,14100461,v1642726912,Employment,Persons in thousands,units,,,,181.3
+2020,"Windsor, Ontario",2021S0503559,14100461,v1642726993,Unemployment,Persons in thousands,units,,,,24.8
+2020,"Windsor, Ontario",2021S0503559,14100461,v1642727047,Unemployment rate,Percent,units,,,,12.0
+2020,"Windsor, Ontario",2021S0503559,14100461,v1642727074,Participation rate,Percent,units,,,,56.5
+2020,"Windsor, Ontario",2021S0503559,14100461,v1642727101,Employment rate,Percent,units,,,,49.7
+2021,Ontario,2021A000235,14100327,v1063546094,Population,Persons in thousands,units,,,,12361.2
+2021,Ontario,2021A000235,14100327,v1063546160,Labour force,Persons in thousands,units,,,,8060.1
+2021,Ontario,2021A000235,14100327,v1063546226,Employment,Persons in thousands,units,,,,7404.8
+2021,Ontario,2021A000235,14100327,v1063546424,Unemployment,Persons in thousands,units,,,,655.3
+2021,Ontario,2021A000235,14100327,v1063546556,Unemployment rate,Percent,units,,,,8.1
+2021,Ontario,2021A000235,14100327,v1063546622,Participation rate,Percent,units,,,,65.2
+2021,Ontario,2021A000235,14100327,v1063546688,Employment rate,Percent,units,,,,59.9
+2021,"Windsor, Ontario",2021S0503559,14100461,v1642726858,Population,Persons in thousands,units,,,,367.2
+2021,"Windsor, Ontario",2021S0503559,14100461,v1642726885,Labour force,Persons in thousands,units,,,,222.8
+2021,"Windsor, Ontario",2021S0503559,14100461,v1642726912,Employment,Persons in thousands,units,,,,202.1
+2021,"Windsor, Ontario",2021S0503559,14100461,v1642726993,Unemployment,Persons in thousands,units,,,,20.6
+2021,"Windsor, Ontario",2021S0503559,14100461,v1642727047,Unemployment rate,Percent,units,,,,9.2
+2021,"Windsor, Ontario",2021S0503559,14100461,v1642727074,Participation rate,Percent,units,,,,60.7
+2021,"Windsor, Ontario",2021S0503559,14100461,v1642727101,Employment rate,Percent,units,,,,55.0
+2022,Ontario,2021A000235,14100327,v1063546094,Population,Persons in thousands,units,,,,12568.4
+2022,Ontario,2021A000235,14100327,v1063546160,Labour force,Persons in thousands,units,,,,8221.5
+2022,Ontario,2021A000235,14100327,v1063546226,Employment,Persons in thousands,units,,,,7764.1
+2022,Ontario,2021A000235,14100327,v1063546424,Unemployment,Persons in thousands,units,,,,457.4
+2022,Ontario,2021A000235,14100327,v1063546556,Unemployment rate,Percent,units,,,,5.6
+2022,Ontario,2021A000235,14100327,v1063546622,Participation rate,Percent,units,,,,65.4
+2022,Ontario,2021A000235,14100327,v1063546688,Employment rate,Percent,units,,,,61.8
+2022,"Windsor, Ontario",2021S0503559,14100461,v1642726858,Population,Persons in thousands,units,,,,375.3
+2022,"Windsor, Ontario",2021S0503559,14100461,v1642726885,Labour force,Persons in thousands,units,,,,226.4
+2022,"Windsor, Ontario",2021S0503559,14100461,v1642726912,Employment,Persons in thousands,units,,,,210.0
+2022,"Windsor, Ontario",2021S0503559,14100461,v1642726993,Unemployment,Persons in thousands,units,,,,16.5
+2022,"Windsor, Ontario",2021S0503559,14100461,v1642727047,Unemployment rate,Percent,units,,,,7.3
+2022,"Windsor, Ontario",2021S0503559,14100461,v1642727074,Participation rate,Percent,units,,,,60.3
+2022,"Windsor, Ontario",2021S0503559,14100461,v1642727101,Employment rate,Percent,units,,,,56.0
+2023,Ontario,2021A000235,14100327,v1063546094,Population,Persons in thousands,units,,,,12922.9
+2023,Ontario,2021A000235,14100327,v1063546160,Labour force,Persons in thousands,units,,,,8483.8
+2023,Ontario,2021A000235,14100327,v1063546226,Employment,Persons in thousands,units,,,,8006.1
+2023,Ontario,2021A000235,14100327,v1063546424,Unemployment,Persons in thousands,units,,,,477.7
+2023,Ontario,2021A000235,14100327,v1063546556,Unemployment rate,Percent,units,,,,5.6
+2023,Ontario,2021A000235,14100327,v1063546622,Participation rate,Percent,units,,,,65.6
+2023,Ontario,2021A000235,14100327,v1063546688,Employment rate,Percent,units,,,,62.0
+2023,"Windsor, Ontario",2021S0503559,14100461,v1642726858,Population,Persons in thousands,units,,,,386.6
+2023,"Windsor, Ontario",2021S0503559,14100461,v1642726885,Labour force,Persons in thousands,units,,,,247.8
+2023,"Windsor, Ontario",2021S0503559,14100461,v1642726912,Employment,Persons in thousands,units,,,,232.3
+2023,"Windsor, Ontario",2021S0503559,14100461,v1642726993,Unemployment,Persons in thousands,units,,,,15.4
+2023,"Windsor, Ontario",2021S0503559,14100461,v1642727047,Unemployment rate,Percent,units,,,,6.2
+2023,"Windsor, Ontario",2021S0503559,14100461,v1642727074,Participation rate,Percent,units,,,,64.1
+2023,"Windsor, Ontario",2021S0503559,14100461,v1642727101,Employment rate,Percent,units,,,,60.1
+2024,Ontario,2021A000235,14100327,v1063546094,Population,Persons in thousands,units,,,,13416.3
+2024,Ontario,2021A000235,14100327,v1063546160,Labour force,Persons in thousands,units,,,,8754.7
+2024,Ontario,2021A000235,14100327,v1063546226,Employment,Persons in thousands,units,,,,8146.1
+2024,Ontario,2021A000235,14100327,v1063546424,Unemployment,Persons in thousands,units,,,,608.6
+2024,Ontario,2021A000235,14100327,v1063546556,Unemployment rate,Percent,units,,,,7.0
+2024,Ontario,2021A000235,14100327,v1063546622,Participation rate,Percent,units,,,,65.3
+2024,Ontario,2021A000235,14100327,v1063546688,Employment rate,Percent,units,,,,60.7
+2024,"Windsor, Ontario",2021S0503559,14100461,v1642726858,Population,Persons in thousands,units,,,,402.9
+2024,"Windsor, Ontario",2021S0503559,14100461,v1642726885,Labour force,Persons in thousands,units,,,,258.6
+2024,"Windsor, Ontario",2021S0503559,14100461,v1642726912,Employment,Persons in thousands,units,,,,237.2
+2024,"Windsor, Ontario",2021S0503559,14100461,v1642726993,Unemployment,Persons in thousands,units,,,,21.4
+2024,"Windsor, Ontario",2021S0503559,14100461,v1642727047,Unemployment rate,Percent,units,,,,8.3
+2024,"Windsor, Ontario",2021S0503559,14100461,v1642727074,Participation rate,Percent,units,,,,64.2
+2024,"Windsor, Ontario",2021S0503559,14100461,v1642727101,Employment rate,Percent,units,,,,58.9
+2025,Ontario,2021A000235,14100327,v1063546094,Population,Persons in thousands,units,,,,13702.0
+2025,Ontario,2021A000235,14100327,v1063546160,Labour force,Persons in thousands,units,,,,8911.0
+2025,Ontario,2021A000235,14100327,v1063546226,Employment,Persons in thousands,units,,,,8227.0
+2025,Ontario,2021A000235,14100327,v1063546424,Unemployment,Persons in thousands,units,,,,684.0
+2025,Ontario,2021A000235,14100327,v1063546556,Unemployment rate,Percent,units,,,,7.7
+2025,Ontario,2021A000235,14100327,v1063546622,Participation rate,Percent,units,,,,65.0
+2025,Ontario,2021A000235,14100327,v1063546688,Employment rate,Percent,units,,,,60.0
+2025,"Windsor, Ontario",2021S0503559,14100461,v1642726858,Population,Persons in thousands,units,,,,408.8
+2025,"Windsor, Ontario",2021S0503559,14100461,v1642726885,Labour force,Persons in thousands,units,,,,263.7
+2025,"Windsor, Ontario",2021S0503559,14100461,v1642726912,Employment,Persons in thousands,units,,,,238.1
+2025,"Windsor, Ontario",2021S0503559,14100461,v1642726993,Unemployment,Persons in thousands,units,,,,25.5
+2025,"Windsor, Ontario",2021S0503559,14100461,v1642727047,Unemployment rate,Percent,units,,,,9.7
+2025,"Windsor, Ontario",2021S0503559,14100461,v1642727074,Participation rate,Percent,units,,,,64.5
+2025,"Windsor, Ontario",2021S0503559,14100461,v1642727101,Employment rate,Percent,units,,,,58.2
+2025-01,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13604.6
+2025-01,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8883.5
+2025-01,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8205.7
+2025-01,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,677.8
+2025-01,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.6
+2025-01,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,65.3
+2025-01,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.3
+2025-01,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,408.5
+2025-01,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,265.6
+2025-01,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,240.9
+2025-01,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,24.7
+2025-01,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,9.3
+2025-01,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,65.0
+2025-01,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,59.0
+2025-02,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13625.1
+2025-02,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8895.5
+2025-02,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8230.0
+2025-02,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,665.5
+2025-02,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.5
+2025-02,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,65.3
+2025-02,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.4
+2025-02,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,408.9
+2025-02,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,266.3
+2025-02,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,241.2
+2025-02,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,25.2
+2025-02,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,9.5
+2025-02,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,65.1
+2025-02,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,59.0
+2025-03,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13644.1
+2025-03,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8900.5
+2025-03,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8233.8
+2025-03,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,666.7
+2025-03,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.5
+2025-03,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,65.2
+2025-03,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.3
+2025-03,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,409.2
+2025-03,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,264.9
+2025-03,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,239.8
+2025-03,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,25.1
+2025-03,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,9.5
+2025-03,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,64.7
+2025-03,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,58.6
+2025-04,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13662.1
+2025-04,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8892.5
+2025-04,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8220.3
+2025-04,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,672.2
+2025-04,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.6
+2025-04,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,65.1
+2025-04,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.2
+2025-04,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,409.4
+2025-04,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,264.9
+2025-04,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,236.1
+2025-04,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,28.8
+2025-04,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,10.9
+2025-04,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,64.7
+2025-04,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,57.7
+2025-05,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13678.7
+2025-05,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8892.0
+2025-05,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8204.4
+2025-05,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,687.5
+2025-05,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.7
+2025-05,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,65.0
+2025-05,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.0
+2025-05,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,409.8
+2025-05,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,262.6
+2025-05,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,234.0
+2025-05,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,28.6
+2025-05,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,10.9
+2025-05,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,64.1
+2025-05,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,57.1
+2025-06,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13693.1
+2025-06,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8894.5
+2025-06,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8200.0
+2025-06,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,694.5
+2025-06,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.8
+2025-06,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,65.0
+2025-06,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.9
+2025-06,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,409.8
+2025-06,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,261.0
+2025-06,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,231.9
+2025-06,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,29.0
+2025-06,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,11.1
+2025-06,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,63.7
+2025-06,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,56.6
+2025-07,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13704.5
+2025-07,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8904.0
+2025-07,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8207.5
+2025-07,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,696.5
+2025-07,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.8
+2025-07,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,65.0
+2025-07,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.9
+2025-07,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,409.5
+2025-07,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,256.2
+2025-07,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,230.3
+2025-07,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,25.9
+2025-07,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,10.1
+2025-07,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,62.6
+2025-07,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,56.2
+2025-08,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13714.5
+2025-08,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8896.0
+2025-08,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8204.9
+2025-08,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,691.1
+2025-08,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.8
+2025-08,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.9
+2025-08,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.8
+2025-08,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,409.0
+2025-08,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,258.8
+2025-08,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,230.0
+2025-08,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,28.8
+2025-08,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,11.1
+2025-08,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,63.3
+2025-08,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,56.2
+2025-09,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13723.6
+2025-09,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8897.3
+2025-09,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8202.2
+2025-09,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,695.0
+2025-09,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.8
+2025-09,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.8
+2025-09,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.8
+2025-09,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,408.6
+2025-09,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,261.3
+2025-09,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,234.0
+2025-09,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,27.3
+2025-09,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,10.4
+2025-09,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,64.0
+2025-09,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,57.3
+2025-10,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13732.5
+2025-10,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8902.5
+2025-10,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8214.3
+2025-10,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,688.2
+2025-10,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.7
+2025-10,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.8
+2025-10,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.8
+2025-10,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,408.3
+2025-10,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,267.5
+2025-10,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,241.5
+2025-10,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,26.0
+2025-10,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,9.7
+2025-10,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,65.5
+2025-10,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,59.1
+2025-11,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13741.0
+2025-11,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8915.3
+2025-11,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8236.4
+2025-11,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,678.9
+2025-11,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.6
+2025-11,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.9
+2025-11,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.9
+2025-11,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,408.0
+2025-11,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,267.4
+2025-11,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,246.0
+2025-11,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,21.4
+2025-11,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,8.0
+2025-11,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,65.5
+2025-11,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,60.3
+2025-12,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13747.3
+2025-12,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8943.9
+2025-12,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8261.1
+2025-12,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,682.7
+2025-12,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.6
+2025-12,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,65.1
+2025-12,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.1
+2025-12,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,407.6
+2025-12,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,266.9
+2025-12,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,246.7
+2025-12,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,20.2
+2025-12,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,7.6
+2025-12,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,65.5
+2025-12,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,60.5
+2026-01,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13750.4
+2026-01,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8918.6
+2026-01,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8246.3
+2026-01,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,672.3
+2026-01,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.5
+2026-01,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.9
+2026-01,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.0
+2026-01,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,407.3
+2026-01,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,263.4
+2026-01,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,242.1
+2026-01,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,21.3
+2026-01,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,8.1
+2026-01,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,64.7
+2026-01,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,59.4
+2026-02,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13752.4
+2026-02,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8908.4
+2026-02,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8231.3
+2026-02,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,677.1
+2026-02,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.6
+2026-02,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.8
+2026-02,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.9
+2026-02,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,407.4
+2026-02,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,259.9
+2026-02,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,239.3
+2026-02,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,20.7
+2026-02,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,8.0
+2026-02,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,63.8
+2026-02,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,58.7
+2026-03,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13754.7
+2026-03,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8872.6
+2026-03,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8208.2
+2026-03,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,664.4
+2026-03,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.5
+2026-03,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.5
+2026-03,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.7
+2026-03,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,407.9
+2026-03,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,259.0
+2026-03,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,236.9
+2026-03,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,22.1
+2026-03,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,8.5
+2026-03,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,63.5
+2026-03,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,58.1
+2026-04,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13757.9
+2026-04,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8895.3
+2026-04,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8221.5
+2026-04,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,673.8
+2026-04,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.6
+2026-04,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.7
+2026-04,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.8
+2026-04,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,408.3
+2026-04,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,255.3
+2026-04,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,234.5
+2026-04,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,20.8
+2026-04,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,8.1
+2026-04,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,62.5
+2026-04,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,57.4
+2026-05,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13761.9
+2026-05,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8904.2
+2026-05,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8247.7
+2026-05,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,656.6
+2026-05,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.4
+2026-05,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.7
+2026-05,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.9
+2026-05,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,408.8
+2026-05,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,253.1
+2026-05,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,232.4
+2026-05,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,20.7
+2026-05,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,8.2
+2026-05,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,61.9
+2026-05,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,56.8
+2026-06,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13767.8
+2026-06,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8908.2
+2026-06,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8270.2
+2026-06,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,638.0
+2026-06,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.2
+2026-06,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.7
+2026-06,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.1
+2026-06,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,409.4
+2026-06,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,252.1
+2026-06,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,232.0
+2026-06,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,20.1
+2026-06,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,8.0
+2026-06,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,61.6
+2026-06,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,56.7
+2026-07,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13775.4
+2026-07,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8911.5
+2026-07,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8295.7
+2026-07,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,615.7
+2026-07,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,6.9
+2026-07,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.7
+2026-07,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.2
+2026-07,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,410.0
+2026-07,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,257.7
+2026-07,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,238.0
+2026-07,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,19.7
+2026-07,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,7.6
+2026-07,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,62.9
+2026-07,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,58.0
+2026-08,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13783.9
+2026-08,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8913.8
+2026-08,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8301.4
+2026-08,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,612.4
+2026-08,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,6.9
+2026-08,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.7
+2026-08,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.2
+2026-08,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,410.5
+2026-08,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,263.9
+2026-08,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,244.1
+2026-08,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,19.8
+2026-08,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,7.5
+2026-08,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,64.3
+2026-08,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,59.5
+2026-09,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13791.3
+2026-09,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8919.5
+2026-09,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8305.9
+2026-09,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,613.6
+2026-09,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,6.9
+2026-09,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.7
+2026-09,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.2
+2026-09,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,411.1
+2026-09,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,264.4
+2026-09,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,245.3
+2026-09,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,19.2
+2026-09,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,7.3
+2026-09,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,64.3
+2026-09,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,59.7
+2026-10,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13801.1
+2026-10,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8918.1
+2026-10,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8290.3
+2026-10,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,627.8
+2026-10,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.0
+2026-10,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.6
+2026-10,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,60.1
+2026-10,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,411.6
+2026-10,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,264.4
+2026-10,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,244.5
+2026-10,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,19.8
+2026-10,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,7.5
+2026-10,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,64.2
+2026-10,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,59.4
+2026-11,Ontario,2021A000235,14100459,v1643278854,Population,Persons in thousands,units,,,,13812.7
+2026-11,Ontario,2021A000235,14100459,v1643278862,Labour force,Persons in thousands,units,,,,8915.3
+2026-11,Ontario,2021A000235,14100459,v1643278870,Employment,Persons in thousands,units,,,,8276.5
+2026-11,Ontario,2021A000235,14100459,v1643278878,Unemployment,Persons in thousands,units,,,,638.8
+2026-11,Ontario,2021A000235,14100459,v1643278886,Unemployment rate,Percent,units,,,,7.2
+2026-11,Ontario,2021A000235,14100459,v1643278894,Participation rate,Percent,units,,,,64.5
+2026-11,Ontario,2021A000235,14100459,v1643278902,Employment rate,Percent,units,,,,59.9
+2026-11,"Windsor, Ontario",2021S0503559,14100459,v1643279694,Population,Persons in thousands,units,,,,412.1
+2026-11,"Windsor, Ontario",2021S0503559,14100459,v1643279702,Labour force,Persons in thousands,units,,,,263.2
+2026-11,"Windsor, Ontario",2021S0503559,14100459,v1643279710,Employment,Persons in thousands,units,,,,239.9
+2026-11,"Windsor, Ontario",2021S0503559,14100459,v1643279718,Unemployment,Persons in thousands,units,,,,23.3
+2026-11,"Windsor, Ontario",2021S0503559,14100459,v1643279726,Unemployment rate,Percent,units,,,,8.9
+2026-11,"Windsor, Ontario",2021S0503559,14100459,v1643279734,Participation rate,Percent,units,,,,63.9
+2026-11,"Windsor, Ontario",2021S0503559,14100459,v1643279742,Employment rate,Percent,units,,,,58.2

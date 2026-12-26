@@ -1,0 +1,20 @@
+https://www150.statcan.gc.ca/n1/tbl/csv/14100461-eng.zip | local file date 2026-12-26 | SHA256 67db20afca80c67600bf3234c40a4b37b1f77647c9bb8a47b58791207b411932
+https://www150.statcan.gc.ca/n1/tbl/csv/14100327-eng.zip | local file date 2026-12-26 | SHA256 6c13ce1dd34c507ad84c37dbea52dabb38c72f2db893260e0966e4b789b4445f
+https://www150.statcan.gc.ca/n1/tbl/csv/14100459-eng.zip | local file date 2026-12-26 | SHA256 f297d7c18f237364c3ab1eefe9c88b0698a37d35d670558f8a51517a87950dd9
+PASS  Unique period, region and indicator
+PASS  Complete periods, regions and categories (420 observations)
+PASS  Stable geography codes
+PASS  Units and scale
+PASS  No missing, suppressed, terminated or flagged observations
+PASS  Positive counts and denominators
+PASS  Labour force reconciliation, max error 0.10 thousand
+PASS  Unemployment rate = 100 x Unemployment / Labour force, max difference 0.04831 pp
+PASS  Employment rate = 100 x Employment / Population, max difference 0.04932 pp
+PASS  Participation rate = 100 x Labour force / Population, max difference 0.04993 pp
+PASS  Output sizes
+PASS  Unemployment rate gaps
+PASS  Employment rate gaps
+PASS  Participation rate gaps
+PASS  Employment index
+PASS  Population index
+PASS  All rolling unemployment changes vs same window last year
