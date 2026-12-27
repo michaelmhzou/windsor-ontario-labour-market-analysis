@@ -1,0 +1,29 @@
+*{box-sizing:border-box}body{margin:0;background:#f3f6f5;color:#153845;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1110px,92%);margin:auto;position:relative}
+header{background:#103340;color:white;overflow:hidden}header .wrap{padding-bottom:34px}
+nav,.tools,.row,.controls,footer,.pick,.legend{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+nav{height:64px;border-bottom:1px solid #ffffff30;margin-bottom:32px;font-size:14px}nav a{color:white;text-decoration:none}nav a+a{margin-left:22px}
+.brand{font-size:18px;font-weight:700;letter-spacing:-.4px}
+a{color:#006b68;text-underline-offset:4px}a:hover{text-decoration:underline}
+.bridge{position:absolute;right:-5%;bottom:0;width:47%;color:#66c7be;opacity:.48;pointer-events:none}
+header p,h1{position:relative;margin:0}header p{color:#dbeae9;max-width:57%}
+h1{font-size:clamp(32px,4.3vw,53px);letter-spacing:-.045em;line-height:1.15;margin:9px 0}
+.eyebrow{color:#006e69;font-size:12px;text-transform:uppercase;letter-spacing:1.4px;font-weight:750}header .eyebrow{color:#8be2cc}
+.tools{margin:24px 0 10px}button,select{cursor:pointer;font:inherit;color:inherit;background:white;border:1px solid #bdcecf;padding:9px 15px;border-radius:7px;font-size:14px;font-weight:630}
+button:hover,select:hover{border-color:#00827b}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #248de0;outline-offset:3px}
+.switch{background:#e1e9e9;padding:4px;border-radius:10px}.switch button{border:0;background:transparent}.switch button[aria-pressed=true]{background:#153e4c;color:white}
+.pick{gap:9px;font-size:14px}.pick label,.note,#status,.controls,footer{color:#506974;font-size:14px}
+#status{margin:8px 0 16px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.metrics button,.panel,details{background:white;border:1px solid #d9e3e2;border-radius:13px;padding:21px;text-align:left}
+.metrics button{font-size:16px;position:relative}.metrics button[aria-pressed=true]{background:#e4f5f1;border-color:#00776f;box-shadow:inset 0 0 0 1px #00776f}
+.metrics button:hover{border-color:#00776f}.metrics strong{display:block;font-size:36px;letter-spacing:-1.3px;color:#006c65}
+.metrics small{font-weight:500;color:#455f6a;font-size:14px;display:block}.metrics b{margin-left:8px;white-space:nowrap}
+.panel,details{margin-top:18px;padding:24px 28px}h2{font-size:24px;letter-spacing:-.6px;line-height:1.2;margin:6px 0}
+.legend{font-size:14px;font-weight:600}.legend span:before{content:"";display:inline-block;width:23px;border-top:3px solid #007972;vertical-align:middle;margin-right:7px}.legend span+span:before{border-top:3px dashed #b35419}
+#plot svg{display:block;width:100%;touch-action:pan-y}#plot{margin:8px 0}.controls{gap:12px}input{flex:1;accent-color:#007972;min-width:80px}output{font-weight:650;color:#163c47}
+#finding{background:#eff6f5;border-left:4px solid #007972;padding:13px 17px;margin:20px 0 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+td,th{text-align:right;padding:9px 10px;border-bottom:1px solid #e3ecec}th{font-weight:600}thead th{font-size:13px;color:#506974;background:#f1f6f6}th:first-child{text-align:left}td:nth-child(2){font-weight:700;color:#006c65}
+.note{margin-bottom:0}summary{cursor:pointer;font-weight:650}footer{padding:24px 0 36px}
+@media(max-width:760px){.bridge{display:none}header p{max-width:100%}nav{margin-bottom:21px;font-size:13px}nav a+a{margin-left:12px}.tools{gap:12px}.metrics{gap:7px}.metrics button{padding:11px 8px;font-size:13px}.metrics strong{font-size:26px}.metrics small{font-size:12px}.metrics b{display:block;margin:3px 0 0}.panel,details{padding:16px}.row{gap:8px}h2{font-size:21px}table{font-size:13px}td,th{padding:8px 3px}thead th{font-size:12px}.controls output{width:100%}.legend{font-size:13px}.pick label{font-size:13px}.pick{gap:6px}button,select{padding:9px 10px}}
+@media(max-width:480px){.metrics{grid-template-columns:1fr}.metrics button{display:grid;grid-template-columns:1.2fr .9fr 1fr;align-items:center;padding:7px 10px}.metrics strong{font-size:23px}.metrics small{text-align:right}.metrics b{margin:0}nav{gap:4px}.brand{font-size:15px}.panel{padding:12px}td,th{font-size:12px}header .eyebrow{font-size:10px}.controls output{font-size:12px}#finding{font-size:14px}}

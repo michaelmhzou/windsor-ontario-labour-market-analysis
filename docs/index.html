@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windsor Labour Market | Michael Zou</title>
+<meta name="description" content="Compare Windsor CMA and Ontario unemployment, employment and participation rates using Statistics Canada Labour Force Survey estimates.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="wrap">
+<nav><a href="https://github.com/michaelmhzou" class="brand">Michael Zou</a><span><a href="https://github.com/michaelmhzou/windsor-ontario-labour-market-analysis/blob/main/report/analytical_briefing.pdf">Research brief ↗</a><a href="https://github.com/michaelmhzou/windsor-ontario-labour-market-analysis">GitHub ↗</a></span></nav>
+<svg class="bridge" viewBox="0 0 570 165" aria-hidden="true" fill="none" stroke="currentColor">
+<path d="M0 139H570M0 145H570M92 152V121L183 9L274 121V152M327 152V121L408 32L489 121V152" opacity=".25"/>
+<g id="cables"></g><path d="M0 125L570 113M0 128L570 116M171 144L183 6L195 144M400 144L408 28L416 144" stroke-width="3"/>
+<path d="M8 152h180m47 0h205m38 0h92m-440 7h130m42 0h188" opacity=".6"/></svg>
+<div class="eyebrow">Statistics Canada &nbsp; / &nbsp; Labour Force Survey</div>
+<h1>Windsor labour market</h1><p>How does Windsor’s census metropolitan area compare with Ontario?</p>
+</div></header>
+<main class="wrap">
+<div class="tools">
+<div class="switch" role="group" aria-label="Time series"><button id="rolling" aria-pressed="true">3-month averages</button><button id="annual" aria-pressed="false">Annual</button></div>
+<div class="pick"><label for="date" id="periodLabel">Ending month</label> <select id="date"></select><button id="reset">Latest</button></div>
+</div>
+<p id="status" role="status">Loading estimates…</p><noscript>Enable JavaScript to explore the data.</noscript>
+<div id="report" hidden>
+<div class="metrics" role="group" aria-label="Choose a rate to chart"></div>
+<section class="panel">
+<div class="row"><div><div class="eyebrow" id="range"></div><h2 id="title"></h2></div>
+<div class="legend"><span>Windsor CMA</span><span>Ontario</span></div></div>
+<div id="plot"></div>
+<div class="controls"><label for="cursor">Explore the chart</label><input id="cursor" type="range" min="0" step="1"><output id="readout" for="cursor"></output></div>
+<p id="finding" aria-live="polite"></p>
+</section>
+<section class="panel">
+<div class="row"><div><div class="eyebrow" id="period"></div><h2>Labour market indicators</h2></div><button id="download">Download CSV ↓</button></div>
+<div class="scroll"><table><thead><tr><th>Indicator</th><th>Windsor CMA</th><th>Ontario</th><th>Windsor change<br>from a year ago</th></tr></thead><tbody></tbody></table></div>
+<p class="note">Counts refer to residents aged 15 and over. Changes in rates are in percentage points (pp). A dash means the prior year is outside the data shown. Counts are rounded independently.</p>
+</section>
+<details><summary>Definitions, sources and limitations</summary>
+<p>Unemployment is the share of the labour force that is unemployed. Employment and participation rates divide the number employed and the labour force, respectively, by the population aged 15 and over. Windsor CMA includes surrounding municipalities. Ontario includes Windsor.</p>
+<p>Three-month averages are seasonally adjusted. Adjacent windows share two months, so compare the same period across years. Annual estimates are a separate series. The survey measures residents with work, including those who commute elsewhere. Differences are descriptive and subject to sampling variability and revisions.</p>
+<p>Statistics Canada · <a href="https://doi.org/10.25318/1410045901-eng">Three-month averages</a> · <a href="https://doi.org/10.25318/1410046101-eng">Annual CMA</a> · <a href="https://doi.org/10.25318/1410032701-eng">Annual province</a> · <a href="https://github.com/michaelmhzou/windsor-ontario-labour-market-analysis/blob/main/outputs/validation_report.txt">Data checks</a></p></details>
+</div>
+<footer>Michael Zou &nbsp; / &nbsp; Independent analysis <span><a href="https://github.com/michaelmhzou/windsor-ontario-labour-market-analysis/tree/main/powerbi">Power BI report ↗</a> &nbsp; <a href="https://github.com/michaelmhzou/windsor-ontario-labour-market-analysis/actions/workflows/refresh.yml">Monthly updates ↗</a></span></footer>
+</main><script src="snapshot.js"></script><script src="dashboard.js"></script></body></html>

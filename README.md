@@ -1,6 +1,8 @@
 # Windsor’s labour market in provincial context
 
-[Open the two-page brief](report/analytical_briefing.pdf) · [Download Labour.pbix](powerbi/Labour.pbix) · [Get the latest project ZIP](powerbi/Labour.zip) · [Power BI guide](powerbi/README.md)
+[Explore the live dashboard](https://michaelmhzou.github.io/windsor-ontario-labour-market-analysis/) · [Open the two-page brief](report/analytical_briefing.pdf) · [Download Labour.pbix](powerbi/Labour.pbix) · [Get the latest project ZIP](powerbi/Labour.zip) · [Power BI guide](powerbi/README.md)
+
+The [web dashboard](https://michaelmhzou.github.io/windsor-ontario-labour-market-analysis/) reads the validated observations from the main branch when opened. Select a rate, switch between annual and rolling estimates, and download the displayed history. If the feed is unavailable, a labelled December 2026 snapshot keeps the dashboard usable.
 
 The **PBIX** opens directly in Power BI Desktop with December 2026 data loaded. The **ZIP** contains the editable project from the latest successful refresh. Extract it, open `Labour.pbip` and select **Home → Refresh**.
 
