@@ -29,4 +29,6 @@ Prompt: “can we similar things like what i've done for the truck crossing proj
 
 ## Power BI
 
-Prompt: “ok, let’s develop a Power BI labour market dashboard”. Codex adapted the truck report layout, generated Power Query inputs, DAX and two report pages, and added Python previews, binding checks and packaging to the refresh job. Desktop testing is pending.
+Prompt: “ok, let’s develop a Power BI labour market dashboard”. Codex adapted the truck report layout, generated Power Query inputs, DAX and two report pages, and added Python previews, binding checks and packaging to the refresh job. On 26 December 2026, Codex refreshed the four embedded tables in Power BI Desktop, selected October 2026 and 2023 on their respective pages, and checked the cards and regional tables. After clearing both selections, Codex saved Labour.pbix with the September–November 2026 and 2025 views.
+
+For the repository update, Codex exported both pages from Power BI Desktop to PDF and rendered them as PNGs. The PBIX and these images document the December snapshot. The monthly workflow continues to rebuild the editable project ZIP and Python previews.

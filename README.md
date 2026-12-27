@@ -1,8 +1,16 @@
 # Windsor’s labour market in provincial context
 
-[Download the Power BI project](powerbi/Labour.zip) · [Opening instructions and DAX](powerbi/README.md)
+[Open the two-page brief](report/analytical_briefing.pdf) · [Download Labour.pbix](powerbi/Labour.pbix) · [Get the latest project ZIP](powerbi/Labour.zip) · [Power BI guide](powerbi/README.md)
 
-![Rolling labour market data preview](powerbi/rolling.png)
+The **PBIX** opens directly in Power BI Desktop with December 2026 data loaded. The **ZIP** contains the editable project from the latest successful refresh. Extract it, open `Labour.pbip` and select **Home → Refresh**.
+
+### Power BI report · December 2026 snapshot
+
+[![Latest conditions for September–November 2026. Windsor CMA unemployment was 8.9% versus 7.2% in Ontario.](powerbi/desktop-2026-12/rolling.png)](powerbi/desktop-2026-12/rolling.png)
+
+[View the annual trends page](powerbi/desktop-2026-12/annual.png) · [See the latest automated preview](powerbi/rolling.png)
+
+The report images and PBIX preserve the December release. The estimates below update with GitHub Actions.
 
 <!-- latest -->
 ## Latest estimates
