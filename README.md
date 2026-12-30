@@ -1,10 +1,24 @@
 # Windsor’s labour market in provincial context
 
-[Explore the live dashboard](https://michaelmhzou.github.io/windsor-ontario-labour-market-analysis/) · [Open the two-page brief](report/analytical_briefing.pdf) · [Download Labour.pbix](powerbi/Labour.pbix) · [Get the latest project ZIP](powerbi/Labour.zip) · [Power BI guide](powerbi/README.md)
+[Explore the live dashboard](https://michaelmhzou.github.io/windsor-ontario-labour-market-analysis/) · [Tableau Public](https://public.tableau.com/app/profile/michael.zou5283/viz/Windsor-Labour-Portfolio/Windsorunemploymentgap) · [Open the two-page brief](report/analytical_briefing.pdf) · [Download Labour.pbix](powerbi/Labour.pbix) · [Get the latest project ZIP](powerbi/Labour.zip) · [Power BI guide](powerbi/README.md)
 
 The [web dashboard](https://michaelmhzou.github.io/windsor-ontario-labour-market-analysis/) reads the validated observations from the main branch when opened. Select a rate, switch between annual and rolling estimates, and download the displayed history. If the feed is unavailable, a labelled December 2026 snapshot keeps the dashboard usable.
 
 The **PBIX** opens directly in Power BI Desktop with December 2026 data loaded. The **ZIP** contains the editable project from the latest successful refresh. Extract it, open `Labour.pbip` and select **Home → Refresh**.
+
+### Tableau Public · Windsor CMA and Ontario through November 2026
+
+[Open all three Tableau dashboards](https://public.tableau.com/app/profile/michael.zou5283/viz/Windsor-Labour-Portfolio/Windsorunemploymentgap) · [Three-month averages](tableau/Labour-Rolling.png) · [Annual trends](tableau/Labour-Annual.png)
+
+In September–November 2026, unemployment was **8.9% in Windsor CMA and 7.2% in Ontario**. The 1.7 percentage point gap was the largest of the 11 periods shown. Employment rates were 58.2% and 59.9%, respectively.
+
+[![Unemployment gap by three-month period ending January to November 2026, with the two regional rates below](tableau/Labour-Gap.png)](https://public.tableau.com/app/profile/michael.zou5283/viz/Windsor-Labour-Portfolio/Windsorunemploymentgap)
+
+**Try it.** Hover over a bar or a rate to highlight the same period in the other view. Select **2026-09** to see a 0.4 percentage point gap for July–September. Click blank chart space and set **Period** to **(All)** to restore the latest result. Use **Area** and **Period** on the trend tabs to narrow the comparison.
+
+**How the KPI works.** For each period, Tableau subtracts Ontario's unemployment rate from Windsor CMA's using a separate conditional average for each geography. The card uses `{ EXCLUDE [Area] : MAX([Period]) }` to compare both rates for the latest selected period. Ontario includes Windsor CMA, so the rates are never added. Adjacent three-month windows share two months. The annual view keeps 2019–2025 estimates separate.
+
+*Tableau uses a fixed Statistics Canada Labour Force Survey extract. See the source tables below. The repository refresh does not update Tableau Public.*
 
 ### Power BI report · December 2026 snapshot
 
